@@ -1,0 +1,48 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+:root{
+
+--blue-950: hsl(240, 53%, 14%);
+--green-500: hsl(136, 64%, 51%);
+--cayn-400: hsl(192, 69%, 51%);
+--Gray-600: hsl(233, 8%, 62%);
+--Gray-100: hsl(220, 16%, 96%);
+--Gray-50: hsl(0, 0%, 98%);
+--White-1: hsl(0, 100%, 100%);
+
+--Font-size: 18px
+
+
+
+}
+
+body{
+  overflow-x: hidden;
+font-size: var(--Font-size);
+
+
+  font-family: 'Public Sans', sans-serif;
+
+}
+
+.btn-header button{
+    
+width: 8rem;
+height: 2rem;
+border-radius:20px ;
+background: linear-gradient( to bottom, rgb(86, 237, 86),rgb(169, 169, 247));  
+border: none;
+
+
+}
+
+.btn-main {
+color: var(--Gray-50);
+
+}
+

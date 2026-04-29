@@ -1,0 +1,203 @@
+
+main{
+z-index: 1;
+margin-top: 2rem;
+
+}
+
+.btn-main{
+
+    width: 8rem;
+height: 2rem;
+border-radius:20px ;
+background: linear-gradient( to bottom, rgb(86, 237, 86),rgb(169, 169, 247));  
+border: none;
+
+}
+
+.sec1 h1{
+
+width: 25%;
+margin-left: 5rem;
+font-weight: 300;
+color: var(--blue-950);
+position: relative;
+top: 5rem;
+}
+
+.sec1 p{
+
+color: var(--Gray-600);
+
+margin-top:7rem ;
+margin-left: 5rem;
+width: 34%;
+
+}
+
+
+.img-main1{
+    display: flex;
+    justify-content: end;
+    align-items: start;
+overflow: hidden;
+margin-top: -16rem;
+}
+.img-main1 img{
+z-index: 1;
+width: 55rem;
+transform: translateX(200px) ;
+margin-top: -5rem;
+}
+
+
+
+
+.img-main2{
+    display: flex;
+
+justify-content: end;
+overflow: hidden;
+margin-top: -39.7rem;
+}
+
+.img-main2 img{
+z-index: 2;
+
+    width: 40rem;
+    margin-top:-5rem ;
+    transform: translateX(100px);
+
+}
+
+
+.btn-main{
+
+    position: relative;
+bottom: 27rem;
+left: 5rem;
+}
+
+.sec2{
+
+background-color:var(--Gray-50) ;
+margin-top: -8rem;
+height: 42rem;
+}
+
+.sec2 h2{
+
+color: var(--blue-950);
+font-weight:300 ;
+transform: translateX(95px);
+position: relative;
+top: 5rem;
+
+}
+.sec2 p{
+
+
+
+transform: translateX(95px);
+position: relative;
+top: 7rem;
+color: var(--Gray-600);
+margin-bottom: 5rem;
+width: 50%;
+
+}
+
+
+
+.div-sec3{
+
+display: grid;
+grid-template-columns: repeat(4,1fr);
+
+gap: 2rem;
+
+margin-left: 7rem;
+margin-top: 14rem;
+
+}
+
+.div-sec3 p{
+
+width: 100%;
+
+
+
+transform: translate(-20px , -65px);
+
+}
+
+
+.div-sec3 h3{
+    color: var(--blue-950);
+    margin-top: 2rem;
+font-weight: 300;
+transform: translateX(-15px);
+}
+
+
+/* sec4.... */
+
+.sec4{
+
+height: 50rem;
+
+}
+
+.div-sec4{
+
+
+display: inline-flex;
+flex-direction: row;
+gap: 1rem;
+}
+
+.sec4 img{
+width: 17rem;
+border-radius: 10px;
+}
+
+
+
+.sec4 h2{
+
+font-weight: 300;
+
+color: var(--blue-950);
+
+
+transform: translate(5rem ,7rem);
+
+}
+
+
+.div-sec4  div{
+
+background-color: rgb(251, 249, 249);
+
+border-radius:10px ;
+
+width: 17rem;
+height: 29rem;
+transform: translate(4rem ,10rem);
+}
+
+.div-sec4 p{
+
+color: var(--Gray-600);
+margin-top: 1.5rem;
+margin-left: .5rem;
+
+}
+
+.div-sec4 h3{
+
+color: var(--blue-950);
+margin-top: 2rem;
+font-weight: 300;
+margin-left: .5rem;
+}

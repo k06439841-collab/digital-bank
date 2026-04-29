@@ -1,0 +1,56 @@
+
+header{
+  
+display: flex;
+z-index: 10;
+background-color: white;
+}
+
+
+
+.logo-header{
+margin-left: 5rem ;
+margin-top: 1rem;
+
+}
+
+.button-header{
+
+display: flex;
+gap: 2rem;
+margin-left: 20rem;
+margin-top: 1.5rem;
+
+}
+
+.button-header button{
+
+background-color: white;
+border: none;
+color: var(--Gray-600);
+}
+
+.btn-header{
+
+
+margin-left: 13rem;
+margin-top: 1.2rem;
+
+}
+
+
+.btn-header button{
+    
+width: 8rem;
+height: 2rem;
+border-radius:20px ;
+background: linear-gradient( to bottom, rgb(86, 237, 86),rgb(169, 169, 247));  
+border: none;
+color: var(--Gray-50);
+
+
+}
+
+
+
+
